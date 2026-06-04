@@ -1,0 +1,204 @@
+
+/* Umum */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f2f6e;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: flex-start;
+}
+
+button, input, select {
+    font-family: inherit;
+    font-size: 16px;
+}
+
+/* Container */
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Reserve Page Style */
+.reserve-page {
+    background: #102a70;
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.reserve-page h1 {
+    text-align: center;
+    font-family: serif;
+    font-weight: 900;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.reserve-page label {
+    display: block;
+    margin: 15px 0 5px;
+}
+
+.reserve-page input[type=text],
+.reserve-page input[type=tel],
+.reserve-page select,
+.reserve-page input[type=search] {
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 15px;
+    border: none;
+    margin-bottom: 10px;
+    background-color: #f4e8d4;
+    color: #222;
+}
+
+.reserve-page button {
+    background: #abb9e9;
+    width: 100%;
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    color: #0f2f6e;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.reserve-page button:hover {
+    background-color: #7e8ed9;
+}
+
+/* Back to home button */
+.back-home {
+    display: inline-block;
+    padding: 6px 10px;
+    background-color: #557FE7;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Price List style */
+.price-list {
+    background: #d4cbb7;
+    border-radius: 10px;
+    width: 320px;
+    padding: 20px;
+    color: #444;
+}
+
+.price-list h2 {
+    text-align: right;
+    margin-bottom: 15px;
+    font-weight: 900;
+    font-size: 28px;
+}
+
+.price-item {
+    background-color: #7f88bc;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    padding: 12px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-item div {
+    font-size: 14px;
+}
+
+.price-item .stars {
+    color: #ffce54;
+}
+
+.price-item:hover {
+    background-color: #5a619d;
+}
+
+.note {
+    font-size: 13px;
+    margin-top: 20px;
+    color: #333;
+}
+
+/* Payment Page */
+.payment-page {
+    background: #102a70;
+    padding: 30px;
+    border-radius: 10px;
+    width: 550px;
+    color: white;
+    position: relative;
+}
+
+.payment-page h2 {
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 20px;
+}
+
+.payment-page label {
+    display: block;
+    margin: 15px 0 5px;
+}
+
+.payment-page input[type=text],
+.payment-page input[type=number] {
+    width: 65%;
+    padding: 8px 12px;
+    border-radius: 15px;
+    border: none;
+    background-color: #f4e8d4;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.expiry-cw {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.expiry-cw input {
+    width: 30%;
+}
+
+/* Payment button */
+.payment-page button {
+    margin-top: 20px;
+    background-color: #abb9e9;
+    padding: 12px 36px;
+    border: none;
+    border-radius: 15px;
+    color: #0f2f6e;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.payment-page button:hover {
+    background-color: #7e8ed9;
+}
+
+/* Image for credit card on right side */
+.payment-graphic {
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    width: 180px;
+    opacity: 0.85;
+}
+
+

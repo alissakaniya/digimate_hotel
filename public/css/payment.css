@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #01133b;
+    color: white;
+}
+
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.payment-wrapper {
+    background: #0b1b4d;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.payment-content {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.payment-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.payment-form label {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.payment-form input,
+.payment-form select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 15px;
+    border: none;
+    background-color: #f5eecb;
+    color: #222;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.input-small {
+    flex: 1;
+}
+
+.payment-form button {
+    margin-top: 20px;
+    padding: 12px 36px;
+    background-color: #9eb7ff;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.card-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-image img {
+    max-width: 100%;
+    border-radius: 15px;
+}

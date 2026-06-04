@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #001a4d;
+  color: white;
+}
+
+.container {
+  width: 85%;
+  margin: 30px auto;
+  background: linear-gradient(180deg, #0044aa, #001a4d);
+  border-radius: 12px;
+  padding: 40px;
+  position: relative;
+}
+
+.wave {
+  position: absolute;
+  object-fit: cover;
+  margin-top: -10px;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 0;
+}
+
+.top-bar {
+  text-align: right;
+  position: relative;
+  z-index: 10;
+}
+
+.logo-hotel {
+  width: 130px;       
+  margin-bottom: 10px;
+  filter: drop-shadow(0 0 4px rgba(0,0,0,0.3));
+}
+
+.home-btn {
+  background: #e0e6f3;
+  color: black;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  z-index: 2    0;
+}
+
+.header {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.header h1 {
+  font-family: 'Georgia', serif;
+  margin: 0;
+  letter-spacing: 3px;
+  font-size: 38px;
+}
+
+.header h2 {
+  margin-top: 5px;
+  font-size: 22px;
+}
+
+.hr-line {
+  border: none;
+  height: 1px;
+  background: white;
+  width: 100%;
+  margin: 25px 0;
+  opacity: .3;
+}
+
+.section-title{
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:25px;
+    color:white;
+}
+
+.detail-section{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    margin-bottom:50px;
+}
+
+.detail-left p{
+    margin:10px 0;
+}
+
+.order-box{
+    border:2px solid #ffc107;
+    border-radius:6px;
+    padding:10px 18px;
+    font-weight:600;
+    white-space:nowrap;
+}
+
+table{
+    width:100%;
+    margin-top:40px;
+    border-collapse:collapse;
+}
+table th{
+    padding:15px 10px;
+    text-align:left;
+    border-bottom:1px solid rgba(255,255,255,0.4);
+}
+
+table td{
+    padding:15px 10px;
+}
+
+.total {
+  margin-top: 25px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.download {
+  margin-top: 30px;
+  text-align: right;
+}
+
+.download button {
+  padding: 12px 25px;
+  background: #d3d8ea;
+  color: black;
+  border: none;
+  border-radius: 25px;
+  font-size: 17px;
+  cursor: pointer;
+  font-weight: bold;
+}

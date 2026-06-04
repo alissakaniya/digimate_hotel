@@ -1,0 +1,81 @@
+/* reset */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdf6e3;
+    padding: 30px;
+}
+
+/* Judul */
+h2 {
+    text-align: center;
+    color: #102A6B;
+    margin-bottom: 25px;
+}
+
+/* Form container */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Label */
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #102A6B;
+}
+
+/* Input field */
+form input[type="text"],
+form input[type="number"],
+form input[type="file"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border: 2px solid #F3D38C;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border-color: #102A6B;
+    outline: none;
+}
+
+/* Button */
+form button {
+    background-color: #102A6B;
+    color: #F3D38C;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #F3D38C;
+    color: #102A6B;
+}
+
+/* Link kembali */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #102A6B;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #F3D38C;
+}
